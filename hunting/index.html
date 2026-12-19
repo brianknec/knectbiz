@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Websites for Hunting Outfitters & Ranches | Knect Biz</title>
   <meta name="description" content="Clean, fast websites for hunting outfitters, lodges, and ranches. Built by Knect Biz in Hitchcock, TX.">
-  <meta name="theme-color" content="#090D16">
+  <meta name="theme-color" content="#070B14">
   <link rel="stylesheet" href="../styles.css">
 </head>
 <body>
@@ -20,12 +20,28 @@
       <a href="../fishing/">Fishing</a>
       <a href="../hunting/" class="active">Hunting</a>
       <a href="../websites-for-roofers-and-contractors/">Contractors</a>
-      <a class="btn btn-primary btn-sm" href="../checkup/">Free Checkup</a>
     </nav>
+    <div class="header-actions">
+      <a class="header-phone" href="tel:+18326659284">(832) 665-9284</a>
+      <a class="btn btn-primary btn-sm" href="../checkup/">Free Checkup</a>
+    </div>
+    <div class="mobile-controls">
+      <a class="btn btn-primary btn-xs" href="../checkup/">Checkup</a>
+      <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" onclick="var d=document.getElementById('mobile-nav');var o=d.classList.toggle('open');this.setAttribute('aria-expanded',o);">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+    </div>
   </div>
+  <nav id="mobile-nav" class="nav-drawer" aria-label="Mobile Navigation">
+    <a href="../our-work/">Our Work</a>
+    <a href="../fishing/">Fishing Charters</a>
+    <a href="../hunting/" class="active">Hunting Outfitters</a>
+    <a href="../websites-for-roofers-and-contractors/">Roofers &amp; Contractors</a>
+    <a href="../checkup/">Free 14-Point Checkup</a>
+  </nav>
 </header>
 <main>
-<section class="hero">
+<section class="hero hero-compact">
   <div class="container">
     <span class="eyebrow">Hunting Outfitters &amp; Ranches</span>
     <h1>Ranch and outfitter sites built to fill your season.</h1>
@@ -83,5 +99,9 @@
     </div>
   </div>
 </footer>
+<div class="mobile-sticky-bar" aria-label="Quick Contact">
+  <a class="btn btn-primary" href="tel:+18326659284">Call (832) 665-9284</a>
+  <a class="btn btn-outline" href="../checkup/">Free Checkup</a>
+</div>
 </body>
 </html>
