@@ -23,6 +23,7 @@
 ### Standing Governance Rules (Non-Negotiable)
 - **Brian owns:** who gets contacted, pricing, contracts, closing, and spending money.
 - **Knect Biz Ops runs:** lead sourcing, email verification, live mobile site checks, copy drafting, 30-minute weekday reply monitoring, hot-lead alerting, evening scoreboard, and post-close website builds (GitHub + Hostinger packages).
+- **Sole Operator:** Brian instructed Claude to completely stop all other work — **Knect Biz Ops is now the sole operator** for all Knect Biz outreach, monitoring, and website operations.
 - **Pricing Firewall:** Zero pricing ever goes to any prospect without Brian's explicit yes.
 - **Excluded Platforms:** Never Upwork or Toptal.
 
@@ -133,12 +134,12 @@ Open the prospect's live URL in mobile viewport (390×844) and log **one concret
 - **Format:** Plain text only, open/click tracking **OFF** (HubSpot: plain text improves deliverability and avoids Promotions tab).
 - **Subject Line:** Specific to their live site defect (Backlinko: **+30.5% response rate** for personalized subjects). Start lowercase per Knect standard; if Wave 1 reply rate is <1.5% after 200 fresh contacts, A/B test sentence case (Sales.co: 0.71% sentence-case vs 0.46% all-lowercase replies; Gong: +11% opens for lowercase).
 - **Prohibited in Email 1:** Zero exclamation marks (`!`), NO Wave Dancer name-drop (saved for Email 2), NO mockup offer, NO pricing, NO calendar link.
-- **CTA:** Interest + small audit offer (*"If it's worth a look, reply 'send it' and I'll show you what I'd change."*) — combines Gong's two highest-converting CTA types (**30% cold success** for interest ask; **+28% replies** for audit offer).
+- **CTA:** Natural, human interest ask (*"Are you interested in getting that taken care of? We'd love to help you get that fixed and see what else we can do for you."*) — non-robotic, conversational, and aligned with Gong's **30% cold success** interest-based CTA.
 - **Signature:** `Brian / Knect / (832) 665-9284` + plain `Unsubscribe: https://knectbiz.com/unsubscribe/`.
 
 ### Ready-to-Use 3-Email Sequence (Top Niche: Houston/Galveston Roofing & HVAC)
 
-#### Email 1 — Day 0 (Cold Opener | **71 words** | 0 `!` | No Wave Dancer | No Mockup)
+#### Email 1 — Day 0 (Cold Opener | **86 words** | 0 `!` | No Wave Dancer | No Mockup)
 **Subject:** `your header call button`
 
 ```text
@@ -148,7 +149,7 @@ I pulled up Gulf Coast Roofing on my phone this morning and noticed your header 
 
 Are mobile visitors finding the right number when they need a roof estimate?
 
-If it's worth a look, reply "send it" and I'll show you what I'd change.
+Are you interested in getting that taken care of? We'd love to help you get that fixed and see what else we can do for you.
 
 Brian
 Knect
@@ -178,7 +179,7 @@ Unsubscribe: https://knectbiz.com/unsubscribe/
 ```text
 Hi Marcus,
 
-Last note from me on the mobile call button and 2019 footer. If fixing that is on your list this quarter, reply "send it" and I'll send over my notes. If not, no problem at all.
+Last note from me on the mobile call button and 2019 footer. If getting that taken care of is on your list this quarter, just reply here and we'd be glad to help. If not, no problem at all.
 
 Brian
 Knect
