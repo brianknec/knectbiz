@@ -3,17 +3,21 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Knect | Custom Web Design Built to Convert</title>
-  <meta name="description" content="Custom-coded, fast, mobile-first websites for small and growing businesses. Built in Hitchcock, TX and serving businesses nationwide. Request a free 14-point website checkup.">
+  <title>Knect | Websites Built to Turn Visitors into Paying Customers</title>
+  <meta name="description" content="Fast, custom-coded websites for small and local businesses. Texas-based, serving all 50 states. Get a free 14-point website checkup from Knect.">
   <meta name="theme-color" content="#050811">
   <link rel="icon" type="image/png" href="assets/img/knect-favicon.png">
-  <meta property="og:title" content="Knect | Custom Web Design Built to Convert">
-  <meta property="og:description" content="Custom-coded, fast, mobile-first websites for small and growing businesses. Built in Hitchcock, TX and serving businesses nationwide. Request a free 14-point website checkup.">
+  <meta property="og:title" content="Knect | Websites Built to Turn Visitors into Paying Customers">
+  <meta property="og:description" content="Fast, custom-coded websites for small and local businesses. Texas-based, serving all 50 states. Get a free 14-point website checkup from Knect.">
   <meta property="og:image" content="https://knectbiz.com/assets/img/knect-share-1200x630.png">
   <meta property="og:type" content="website">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@700;800;900&family=Source+Sans+3:wght@400;600;700&display=swap">
+  <link rel="stylesheet" href="styles.css?v=5">
 </head>
 <body>
+<!-- 1. Header -->
 <header class="site-header">
   <div class="container header-inner">
     <a class="brand" href="./" aria-label="Knect Home">
@@ -23,14 +27,14 @@
       <a href="our-work/">Our Work</a>
       <a href="#capabilities">What We Build</a>
       <a href="#process">How It Works</a>
+      <a href="#faq">FAQ</a>
       <a href="checkup/">14-Point Checkup</a>
     </nav>
     <div class="header-actions">
-      <a class="header-phone" href="tel:+18326659284">(832) 665-9284</a>
+      <a class="header-phone" href="tel:+18326659284">Call (832) 665-9284</a>
       <a class="btn btn-primary btn-sm" href="checkup/">Free Checkup</a>
     </div>
     <div class="mobile-controls">
-      <a class="btn btn-primary btn-xs" href="checkup/">Checkup</a>
       <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" onclick="var d=document.getElementById('mobile-nav');var o=d.classList.toggle('open');this.setAttribute('aria-expanded',o);">
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
       </button>
@@ -40,49 +44,50 @@
     <a href="our-work/">Our Work</a>
     <a href="#capabilities">What We Build</a>
     <a href="#process">How It Works</a>
+    <a href="#faq">FAQ</a>
     <a href="checkup/">Free 14-Point Checkup</a>
     <a href="tel:+18326659284">Call (832) 665-9284</a>
   </nav>
 </header>
 <main>
+  <!-- 2. Hero -->
   <section class="hero">
     <div class="container hero-grid">
-      <div>
-        <span class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>Custom Web Design · Hitchcock, TX &amp; Nationwide</span>
-        <h1>Websites built to turn visitors into <span class="text-gradient">paying customers.</span></h1>
-        <p class="hero-sub">Knect designs and builds fast, custom-coded websites for businesses that are tired of slow templates and missed calls. Direct access to Brian, clean mobile execution, and launch timelines measured in days — not months.</p>
+      <div class="hero-copy">
+        <span class="eyebrow">For small and local businesses</span>
+        <h1>Websites built to turn visitors into paying customers.</h1>
+        <p class="hero-sub">Fast, custom-coded websites for small and local businesses tired of slow templates and missed calls. Any industry.</p>
         <div class="cta-row">
           <a class="btn btn-primary" href="checkup/">Get Your Free 14-Point Checkup</a>
-          <a class="btn btn-secondary" href="tel:+18326659284">Call (832) 665-9284</a>
+          <a class="hero-call" href="tel:+18326659284">Call (832) 665-9284</a>
         </div>
-        <div class="hero-proof-row">
-          <span class="hero-proof-item"><span class="stars" aria-hidden="true">★★★★★</span> <strong>5.0</strong> on Google</span>
-          <span class="hero-proof-item"><strong>7-Day</strong> typical rebuild</span>
-          <span class="hero-proof-item"><strong>100%</strong> custom code, zero bloat</span>
+        <p class="trust-line">5.0 on Google. 7-day typical rebuild. 100% custom code. Texas-based, all 50 states.</p>
+        <div class="stat-tiles" aria-label="Knect at a glance">
+          <div class="stat-tile">
+            <div class="stat-val">5.0</div>
+            <div class="stat-label">on Google</div>
+          </div>
+          <div class="stat-tile">
+            <div class="stat-val">7-Day</div>
+            <div class="stat-label">typical rebuild</div>
+          </div>
+          <div class="stat-tile">
+            <div class="stat-val">100%</div>
+            <div class="stat-label">custom code</div>
+          </div>
         </div>
       </div>
 
-      <div class="hero-stage" aria-label="Wave Dancer Charters live website rebuild preview">
-        <div class="browser-frame">
-          <div class="browser-bar">
-            <span class="browser-dots" aria-hidden="true"><span></span><span></span><span></span></span>
-            <span class="browser-url">wavedancercharters.com</span>
-          </div>
-          <div class="browser-screen">
-            <img src="assets/img/wavedancer-desktop.webp" alt="Wave Dancer Charters custom website rebuild on desktop by Knect" width="1280" height="800">
-          </div>
-        </div>
-        <div class="phone-frame" aria-hidden="true">
-          <div class="phone-notch"></div>
-          <div class="phone-screen">
-            <img src="assets/img/wavedancer-mobile.webp" alt="" width="390" height="760">
-          </div>
-        </div>
-        <div class="stage-badge">Live Rebuild · <span>Launched in 7 Days</span></div>
+      <div class="hero-visual">
+        <figure class="phone-shot phone-shot-lg">
+          <img src="assets/img/wavedancer-mobile.webp" alt="Phone screenshot of the live Wave Dancer Charters homepage built by Knect" width="460" height="995">
+        </figure>
+        <p class="visual-caption">Wave Dancer Charters · wavedancercharters.com</p>
       </div>
     </div>
   </section>
 
+  <!-- 3. Google Review -->
   <section class="review-section" aria-label="Client Google Review">
     <div class="container">
       <div class="review-spotlight">
@@ -92,203 +97,165 @@
           <span class="review-sublabel">Knect · Google Business</span>
         </div>
         <div>
-          <blockquote class="review-quote" style="margin:0 0 16px;">“Within a week of me signing a contract Brian had my site moved, updated and totally redesigned with merchandise added with a check-out... these guys are the best in the business.”</blockquote>
+          <blockquote class="review-quote">“Within a week of me signing a contract Brian had my site moved, updated and totally redesigned with merchandise added with a check-out... these guys are the best in the business.”</blockquote>
           <div class="review-meta">
             <span class="review-author"><strong>Greg Ball</strong> · Wave Dancer Charters</span>
-            <a class="review-link" href="https://wavedancercharters.com" target="_blank" rel="noopener">Visit wavedancercharters.com →</a>
+            <a class="review-link" href="https://wavedancercharters.com" target="_blank" rel="noopener">Visit wavedancercharters.com</a>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <section id="work" class="section section-elev">
+  <!-- 4. Real Client Work -->
+  <section id="work" class="section">
     <div class="container">
       <div class="section-header">
         <span class="section-kicker">Real Client Work</span>
-        <h2>Live websites built for real businesses.</h2>
-        <p>Every site is custom-built around how your customers actually buy — fast on phones, clear on desktop, and engineered to drive calls, bookings, and online orders.</p>
+        <h2>Live websites built for real small businesses.</h2>
       </div>
 
-      <div class="case-grid">
-        <article class="case-card">
-          <div class="case-visual">
-            <div class="browser-frame">
-              <div class="browser-bar">
-                <span class="browser-dots" aria-hidden="true"><span></span><span></span><span></span></span>
-                <span class="browser-url">wavedancercharters.com</span>
-              </div>
-              <div class="browser-screen">
-                <img src="assets/img/wavedancer-desktop.webp" alt="Wave Dancer Charters website designed by Knect" loading="lazy" width="1280" height="800">
-              </div>
-            </div>
-            <div class="phone-frame" aria-hidden="true">
-              <div class="phone-notch"></div>
-              <div class="phone-screen">
-                <img src="assets/img/wavedancer-mobile.webp" alt="" loading="lazy" width="390" height="760">
-              </div>
-            </div>
+      <div class="work-grid">
+        <article class="work-card">
+          <div class="work-visual">
+            <figure class="phone-shot">
+              <img src="assets/img/wavedancer-mobile.webp" alt="Phone screenshot of the live Wave Dancer Charters website built by Knect" loading="lazy" width="460" height="995">
+            </figure>
           </div>
-          <div class="case-body">
-            <div class="case-top">
-              <span class="case-type">Full Redesign + E-Commerce</span>
-              <a class="case-live" href="https://wavedancercharters.com" target="_blank" rel="noopener">Live Site →</a>
-            </div>
+          <div class="work-body">
             <h3>Wave Dancer Charters</h3>
-            <p>Complete site migration, modern custom redesign, and a built-in merchandise store with online checkout — delivered from signed contract to live launch in 7 days.</p>
-            <div class="pill-row">
-              <span class="pill">7-Day Turnaround</span>
-              <span class="pill">Merch Checkout</span>
-              <span class="pill">Mobile-First Booking</span>
-            </div>
+            <p>Site moved, updated and totally redesigned, with a merchandise store and online checkout added.</p>
+            <a class="text-link" href="https://wavedancercharters.com" target="_blank" rel="noopener">View live site</a>
           </div>
         </article>
 
-        <article class="case-card">
-          <div class="case-visual">
-            <div class="browser-frame">
-              <div class="browser-bar">
-                <span class="browser-dots" aria-hidden="true"><span></span><span></span><span></span></span>
-                <span class="browser-url">myrlscountry.com</span>
-              </div>
-              <div class="browser-screen">
-                <img src="assets/img/myrls-desktop.webp" alt="Myrl's Country storefront designed by Knect" loading="lazy" width="1280" height="800">
-              </div>
-            </div>
-            <div class="phone-frame" aria-hidden="true">
-              <div class="phone-notch"></div>
-              <div class="phone-screen">
-                <img src="assets/img/myrls-mobile.webp" alt="" loading="lazy" width="390" height="760">
-              </div>
-            </div>
+        <article class="work-card">
+          <div class="work-visual">
+            <figure class="phone-shot">
+              <img src="assets/img/myrls-mobile.webp" alt="Phone screenshot of the live Myrl's Country website built by Knect" loading="lazy" width="460" height="995">
+            </figure>
           </div>
-          <div class="case-body">
-            <div class="case-top">
-              <span class="case-type">Storefront &amp; Brand Presence</span>
-              <a class="case-live" href="https://myrlscountry.com" target="_blank" rel="noopener">Live Site →</a>
-            </div>
+          <div class="work-body">
             <h3>Myrl's Country</h3>
-            <p>High-contrast custom storefront and brand website built for fast mobile browsing, sharp product photography, and clean navigation from first click to checkout.</p>
-            <div class="pill-row">
-              <span class="pill">Custom Storefront</span>
-              <span class="pill">Brand Identity</span>
-              <span class="pill">Fast Mobile UX</span>
-            </div>
+            <p>Custom storefront and brand website built for fast mobile browsing and clear product presentation.</p>
+            <a class="text-link" href="https://myrlscountry.com" target="_blank" rel="noopener">View live site</a>
           </div>
         </article>
       </div>
+      <p class="section-more"><a class="text-link" href="our-work/">See all our work</a></p>
     </div>
   </section>
 
-  <section id="capabilities" class="section">
+  <!-- 5. What Knect Builds -->
+  <section id="capabilities" class="section section-alt">
     <div class="container">
       <div class="section-header">
         <span class="section-kicker">What Knect Builds</span>
         <h2>Built for any business that wants a website that pulls its weight.</h2>
-        <p>Whether you sell services, run a storefront, book appointments, or ship products nationwide, we strip away the bloat and build a site that makes choosing you effortless.</p>
+        <p>Whether you sell services, run a storefront, book appointments, or ship products, Knect builds a site that makes choosing you easy.</p>
       </div>
 
       <div class="grid-3">
         <div class="card">
-          <span class="card-num">01</span>
-          <h3>Custom Redesigns &amp; Fast Migrations</h3>
-          <p>We move you off slow, outdated WordPress or DIY builders onto clean custom code — with zero downtime and a sharper first impression from day one.</p>
+          <h3>Custom Websites &amp; Redesigns</h3>
+          <p>Clean, custom-coded websites and redesigns that move you off slow templates, with a sharper first impression from day one.</p>
         </div>
         <div class="card">
-          <span class="card-num">02</span>
-          <h3>Mobile-First Conversion &amp; Lead Capture</h3>
-          <p>Most of your customers check you out on a phone. We put your offer, proof, tap-to-call buttons, and quote or booking flows right where thumbs land.</p>
+          <h3>Online Stores</h3>
+          <p>Merchandise and product stores with online checkout, built for fast browsing and easy buying on a phone.</p>
         </div>
         <div class="card">
-          <span class="card-num">03</span>
-          <h3>E-Commerce &amp; Ongoing Management</h3>
-          <p>Need online checkout, merchandise, or fast updates when you add new products and photos? We handle the build, hosting, and ongoing care without headaches.</p>
+          <h3>Marketing &amp; Ongoing Care</h3>
+          <p>Tap-to-call buttons, clear quote and booking paths, and ongoing updates whenever you need edits, new pages, or support.</p>
         </div>
       </div>
 
       <div class="breadth-strip">
-        <span><strong>Who we work with:</strong> Service businesses, local trades, retail &amp; e-commerce stores, marine &amp; outdoor brands, and growing companies across Texas &amp; nationwide.</span>
-        <a class="review-link" href="our-work/">Explore Our Work →</a>
+        <strong>Who we work with:</strong> Service businesses, local trades, retail and e-commerce stores, marine and outdoor brands, and growing companies in Texas and all 50 states.
       </div>
     </div>
   </section>
 
-  <section id="process" class="section section-elev">
+  <!-- 6. How It Works -->
+  <section id="process" class="section">
     <div class="container">
       <div class="section-header">
         <span class="section-kicker">How It Works</span>
-        <h2>Simple process. Fast launch. Zero agency runaround.</h2>
+        <h2>Simple process. Fast launch. You work with Brian.</h2>
       </div>
       <div class="grid-3">
         <div class="card">
           <span class="card-num">01</span>
           <h3>Free 14-Point Checkup</h3>
-          <p>We inspect your current website on a real phone and send you a short, plain-English breakdown of the biggest issues costing you calls or sales.</p>
+          <p>Brian checks your current website and sends a short, plain-English breakdown of the biggest issues costing you calls or sales.</p>
         </div>
         <div class="card">
           <span class="card-num">02</span>
-          <h3>Custom Build &amp; Review</h3>
-          <p>Once you say go, Brian designs and codes your new site from scratch — with clear updates and real preview links before anything goes live.</p>
+          <h3>Custom Build and Review</h3>
+          <p>Once you say go, Brian designs and codes your new site from scratch, with real preview links before anything goes live.</p>
         </div>
         <div class="card">
           <span class="card-num">03</span>
-          <h3>Launch &amp; Ongoing Care</h3>
-          <p>We handle the migration, speed optimization, and launch cleanly, then stay on call whenever you need edits, new pages, or support.</p>
+          <h3>Launch and Ongoing Care</h3>
+          <p>Knect handles the launch cleanly, then stays on call whenever you need edits, new pages, or support.</p>
         </div>
+      </div>
+      <p class="direct-line">You work directly with Brian, never a junior account manager.</p>
+    </div>
+  </section>
+
+  <!-- 7. FAQ -->
+  <section id="faq" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-kicker">FAQ</span>
+        <h2>Common questions.</h2>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item" open>
+          <summary>What does the free 14-point checkup cover?</summary>
+          <p>Brian reviews your current website by hand on 14 points, including how it looks and works on a phone, speed, tap-to-call and contact paths, broken links, and how clearly it turns visitors into customers. You get a short, plain-English summary of what to fix first.</p>
+        </details>
+        <details class="faq-item">
+          <summary>How do quotes work?</summary>
+          <p>After the checkup, Brian sends a custom quote built around what your business needs. There is no cost for the checkup.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Who does the work?</summary>
+          <p>Brian designs, codes, and launches every site. You work directly with him from the first checkup through launch and ongoing care.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Do you work with businesses in all 50 states?</summary>
+          <p>Yes. Knect is based in Hitchcock, Texas and builds websites for small and local businesses in all 50 states.</p>
+        </details>
       </div>
     </div>
   </section>
 
-  <section class="section">
+  <!-- 8. Free Checkup Card -->
+  <section class="section" id="free-checkup">
     <div class="container">
-      <div class="founder-card">
-        <div>
-          <span class="section-kicker">Direct Access</span>
-          <h2>You work directly with Brian — never a junior account manager.</h2>
-          <p>Knect is based in Hitchcock, Texas and serves business owners nationwide. When you call or email, you talk straight to the person designing, coding, and launching your website.</p>
-          <p>No bloated agency retainers, no mystery handoffs, and no waiting three weeks for a simple edit.</p>
-          <div class="founder-contact">
-            <a class="btn btn-primary" href="checkup/">Request Free Checkup</a>
-            <a class="btn btn-secondary" href="tel:+18326659284">(832) 665-9284</a>
-          </div>
-        </div>
-        <div class="stat-grid">
-          <div class="stat-box">
-            <div class="stat-val accent">5.0 ★</div>
-            <div class="stat-label">Verified Google rating from real clients</div>
-          </div>
-          <div class="stat-box">
-            <div class="stat-val">7 Days</div>
-            <div class="stat-label">Typical migration &amp; redesign turnaround</div>
-          </div>
-          <div class="stat-box">
-            <div class="stat-val">1-on-1</div>
-            <div class="stat-label">Direct owner communication with Brian</div>
-          </div>
-          <div class="stat-box">
-            <div class="stat-val">TX + US</div>
-            <div class="stat-label">Hitchcock, TX serving businesses nationwide</div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="cta-band">
-    <div class="container">
-      <div class="cta-panel">
-        <div>
+      <div class="checkup-card">
+        <div class="checkup-card-copy">
           <h2>Ready to see what's holding your website back?</h2>
-          <p>Get a free 14-point website checkup — one short, plain-English email showing what to fix first to win more calls and orders.</p>
+          <p>Get a free 14-point website checkup: one short, plain-English email showing what to fix first to win more calls and orders.</p>
         </div>
-        <div class="cta-row">
-          <a class="btn btn-primary" href="checkup/">Get Your Free Checkup</a>
-          <a class="btn btn-secondary" href="tel:+18326659284">Call (832) 665-9284</a>
+        <div class="checkup-offer">
+          <span class="offer-label">Free 14-Point Checkup</span>
+          <ul class="offer-list">
+            <li>A 14-point look at your current website</li>
+            <li>You work directly with Brian</li>
+            <li>A custom quote built around your needs</li>
+            <li>No cost for the checkup</li>
+          </ul>
+          <a class="btn btn-primary" href="checkup/">Get Your Free 14-Point Checkup</a>
+          <p class="offer-fine">After the checkup, Brian sends a custom quote built around what your business needs.</p>
         </div>
       </div>
     </div>
   </section>
 </main>
+<!-- 9. Footer -->
 <footer class="site-footer">
   <div class="container footer-inner">
     <div class="footer-left">
@@ -308,8 +275,8 @@
   </div>
 </footer>
 <div class="mobile-sticky-bar" aria-label="Quick Contact">
-  <a class="btn btn-primary" href="tel:+18326659284">Call (832) 665-9284</a>
-  <a class="btn btn-secondary" href="checkup/">Free Checkup</a>
+  <a class="btn btn-primary" href="checkup/">Free Checkup</a>
+  <a class="btn btn-outline" href="tel:+18326659284">Call (832) 665-9284</a>
 </div>
 </body>
 </html>
